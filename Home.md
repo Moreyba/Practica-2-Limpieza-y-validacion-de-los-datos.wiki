@@ -4,7 +4,7 @@ Esta práctica ha sido realizado por Moreyba García Cedrés y Mario Ubierna San
 
 ## Dataset
 
-El dataset se ha extraído del siguiente enlace:
+El dataset se ha extraído del siguiente enlace de kaggle siguiente:
 
 https://www.kaggle.com/dhruvildave/top-play-store-games?select=android-games.csv
 
